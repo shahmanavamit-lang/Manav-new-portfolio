@@ -1,0 +1,11 @@
+{
+  "name": "manav-portfolio-mindspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 4182 --bind 127.0.0.1",
+    "build": "node build.mjs",
+    "check": "node --check mindspace.js && node --check papers.js && node --check chat.js && node --check guide.js",
+    "test": "node tests/guide.test.cjs"
+  }
+}

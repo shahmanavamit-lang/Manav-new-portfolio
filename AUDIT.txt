@@ -1,0 +1,8 @@
+Local delivery audit — 26 November 2026
+
+Completed: JS syntax checks; offline guide regression tests; unique HTML IDs and static asset references; production build.
+Performance: hover tilt limited to one update per animation frame, pointer geometry cached, unused room-wide pointer handler removed, background animations paused, permanent card GPU hints removed.
+Sharing: 1200x630 social-preview.png and Open Graph/Twitter tags prepared. Before publishing, set og:url and absolute og:image/twitter:image URLs using the final domain.
+Pending: browser visual checks at 1440x900, 1366x768, 1024x768 and 390x844; actual FPS measurements; end-to-end keyboard/drag/chat UI checks. Browser automation was unavailable during this audit. No zero-lag guarantee is made.
+Project screenshots: not present in supplied assets; existing illustrations and live prototype link preserved. Real screenshots/demo recordings still required.
+No Git push or deployment performed.
